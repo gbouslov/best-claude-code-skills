@@ -224,52 +224,52 @@ Source review dates above describe editorial checks of upstream scope and setup.
 
 ## Repository activity
 
-Repository metadata checked **2026-12-29 (UTC)**. Stars, latest default-branch commit and archive status describe each source repository, including shared repositories; they do not measure an individual plugin or skill release. Selection and installation guidance are reviewed separately.
+Repository metadata checked **2026-12-30 (UTC)**. Stars, latest default-branch commit and archive status describe each source repository, including shared repositories; they do not measure an individual plugin or skill release. Selection and installation guidance are reviewed separately.
 
 | Selected resource | Repository stars | Latest repository commit (UTC) | Archived |
 |---|---:|---|---|
-| [Anthropic Skills](https://github.com/anthropics/skills) | 213,236 | [2026-12-22](https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070) | No |
-| [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) | 36,490 | [2026-12-11](https://github.com/vercel-labs/agent-skills/commit/18e8440f8e9eebe072fe1617bf19af957e942a97) | No |
-| [Matt Pocock Skills](https://github.com/mattpocock/skills) | 359,627 | [2026-12-28](https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581) | No |
-| [Superpowers](https://github.com/obra/superpowers) | 345,150 | [2026-12-12](https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195) | No |
-| [Expo Skills](https://github.com/expo/skills) | 4,480 | [2026-12-17](https://github.com/expo/skills/commit/759923e0f388dbdab41d014a47fbf87a74bf6621) | No |
-| [Trail of Bits Skills](https://github.com/trailofbits/skills) | 9,211 | [2026-12-10](https://github.com/trailofbits/skills/commit/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5) | No |
-| [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) | 60,176 | [2026-12-14](https://github.com/obsidianmd/obsidian-skills/commit/43d0e1faa2c671b07264cfd5e2406d6f5745eba5) | No |
-| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | 69,145 | [2026-12-22](https://github.com/coreyhaines31/marketingskills/commit/52e78c716af775e50b80f72025413872aa0b09b5) | No |
-| [WordPress Agent Skills](https://github.com/WordPress/agent-skills) | 2,496 | [2026-12-14](https://github.com/WordPress/agent-skills/commit/e6d9f2b65f9d18c991c697423268418bf73cd498) | No |
+| [Anthropic Skills](https://github.com/anthropics/skills) | 213,566 | [2026-12-22](https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070) | No |
+| [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) | 36,529 | [2026-12-11](https://github.com/vercel-labs/agent-skills/commit/18e8440f8e9eebe072fe1617bf19af957e942a97) | No |
+| [Matt Pocock Skills](https://github.com/mattpocock/skills) | 361,111 | [2026-12-28](https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581) | No |
+| [Superpowers](https://github.com/obra/superpowers) | 345,658 | [2026-12-12](https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195) | No |
+| [Expo Skills](https://github.com/expo/skills) | 4,488 | [2026-12-17](https://github.com/expo/skills/commit/759923e0f388dbdab41d014a47fbf87a74bf6621) | No |
+| [Trail of Bits Skills](https://github.com/trailofbits/skills) | 9,223 | [2026-12-10](https://github.com/trailofbits/skills/commit/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5) | No |
+| [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) | 60,256 | [2026-12-14](https://github.com/obsidianmd/obsidian-skills/commit/43d0e1faa2c671b07264cfd5e2406d6f5745eba5) | No |
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | 69,470 | [2026-12-29](https://github.com/coreyhaines31/marketingskills/commit/47035bbd89c1b472dc54c011189d234d68e9c234) | No |
+| [WordPress Agent Skills](https://github.com/WordPress/agent-skills) | 2,498 | [2026-12-14](https://github.com/WordPress/agent-skills/commit/e6d9f2b65f9d18c991c697423268418bf73cd498) | No |
 | [Sanity Agent Toolkit](https://github.com/sanity-io/agent-toolkit) | 207 | [2026-12-28](https://github.com/sanity-io/agent-toolkit/commit/535d0f7f665131857b25ade4747bb648e00355b3) | No |
-| [Stripe AI](https://github.com/stripe/ai) | 2,175 | [2026-12-24](https://github.com/stripe/ai/commit/335fe82ee80360ef58431ed621446dcc5ecad105) | No |
-| [Resend Skills](https://github.com/resend/resend-skills) | 229 | [2026-12-23](https://github.com/resend/resend-skills/commit/293d255481a8fb8133f8c7b5365f67088d419097) | No |
-| [Callstack Agent Skills](https://github.com/callstackincubator/agent-skills) | 1,760 | [2026-10-08](https://github.com/callstackincubator/agent-skills/commit/59e9d17446a248b21d86f078fcd0bd2d36db1ca4) | No |
+| [Stripe AI](https://github.com/stripe/ai) | 2,176 | [2026-12-24](https://github.com/stripe/ai/commit/335fe82ee80360ef58431ed621446dcc5ecad105) | No |
+| [Resend Skills](https://github.com/resend/resend-skills) | 229 | [2026-12-29](https://github.com/resend/resend-skills/commit/cf55671722e130d74afe5166d222095007eb02c8) | No |
+| [Callstack Agent Skills](https://github.com/callstackincubator/agent-skills) | 1,761 | [2026-10-08](https://github.com/callstackincubator/agent-skills/commit/59e9d17446a248b21d86f078fcd0bd2d36db1ca4) | No |
 | [React Native Community Skills](https://github.com/react-native-community/skills) | 29 | [2026-08-05](https://github.com/react-native-community/skills/commit/1fb0e0848fc7f4bbf42fec490338613cbc6f6b08) | No |
-| [Flutter Agent Plugins](https://github.com/flutter/agent-plugins) | 3,285 | [2026-12-18](https://github.com/flutter/agent-plugins/commit/4525385100af3536abbe04230bcf2fea265ae56d) | No |
-| [Dart Skills](https://github.com/dart-lang/skills) | 580 | [2026-12-07](https://github.com/dart-lang/skills/commit/f8b0bb938461e87c0fd0bd440f9777b7febc6c76) | No |
-| [iOS Simulator Skill](https://github.com/conorluddy/ios-simulator-skill) | 1,382 | [2026-12-25](https://github.com/conorluddy/ios-simulator-skill/commit/56b48ba2dd44d06b35b717033dfabc1aa91b1ad3) | No |
-| [Supabase Agent Skills](https://github.com/supabase/agent-skills) | 3,304 | [2026-10-02](https://github.com/supabase/agent-skills/commit/c9be0e931b7930f7d02126d04774d904c381e7d7) | No |
-| [Prisma Skills](https://github.com/prisma/skills) | 87 | [2026-12-23](https://github.com/prisma/skills/commit/2e495ae6e31ccd7cbca4433ef0a15b823653ca9a) | No |
-| [Neon Agent Skills](https://github.com/neondatabase/agent-skills) | 130 | [2026-12-27](https://github.com/neondatabase/agent-skills/commit/7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb) | No |
-| [ClickHouse Agent Skills](https://github.com/ClickHouse/agent-skills) | 589 | [2026-12-21](https://github.com/ClickHouse/agent-skills/commit/2ffc33593fe04ea9325a8e537b3839f6ebb7ad11) | No |
-| [Hugging Face Skills](https://github.com/huggingface/skills) | 11,584 | [2026-12-17](https://github.com/huggingface/skills/commit/a36995947892afcd42e27f168c9d9962f54ff273) | No |
-| [Apify Agent Skills](https://github.com/apify/agent-skills) | 2,558 | [2026-12-03](https://github.com/apify/agent-skills/commit/64aa987a6c6d1609a09aa6ed717c5ba8687e1392) | No |
-| [Firecrawl Skills](https://github.com/firecrawl/skills) | 217 | [2026-12-28](https://github.com/firecrawl/skills/commit/e233c19b51b3d71117a0fff0dc1a6d2bfc894d26) | No |
-| [Cloudflare Skills](https://github.com/cloudflare/skills) | 3,809 | [2026-12-17](https://github.com/cloudflare/skills/commit/632f781b4a1f889050af7dbf70e83375135ba1ad) | No |
-| [Microsoft Skills](https://github.com/microsoft/skills) | 3,388 | [2026-12-14](https://github.com/microsoft/skills/commit/a50fc3f32c922763fef923d8ce4623fd5badbf73) | No |
-| [HashiCorp Agent Skills](https://github.com/hashicorp/agent-skills) | 963 | [2026-11-04](https://github.com/hashicorp/agent-skills/commit/5e30fa5c867ba6777c37e4206babfd08049c396f) | No |
-| [Sentry Skills](https://github.com/getsentry/skills) | 1,280 | [2026-12-22](https://github.com/getsentry/skills/commit/6bc9c0e69772c3511c424a063e78f396566927dd) | No |
-| [Playwright Skill](https://github.com/lackeyjb/playwright-skill) | 3,386 | [2026-08-14](https://github.com/lackeyjb/playwright-skill/commit/dd47a6a023e249eb1b36e9e943eab89d0900865d) | No |
+| [Flutter Agent Plugins](https://github.com/flutter/agent-plugins) | 3,289 | [2026-12-18](https://github.com/flutter/agent-plugins/commit/4525385100af3536abbe04230bcf2fea265ae56d) | No |
+| [Dart Skills](https://github.com/dart-lang/skills) | 583 | [2026-12-07](https://github.com/dart-lang/skills/commit/f8b0bb938461e87c0fd0bd440f9777b7febc6c76) | No |
+| [iOS Simulator Skill](https://github.com/conorluddy/ios-simulator-skill) | 1,383 | [2026-12-25](https://github.com/conorluddy/ios-simulator-skill/commit/56b48ba2dd44d06b35b717033dfabc1aa91b1ad3) | No |
+| [Supabase Agent Skills](https://github.com/supabase/agent-skills) | 3,313 | [2026-10-02](https://github.com/supabase/agent-skills/commit/c9be0e931b7930f7d02126d04774d904c381e7d7) | No |
+| [Prisma Skills](https://github.com/prisma/skills) | 89 | [2026-12-23](https://github.com/prisma/skills/commit/2e495ae6e31ccd7cbca4433ef0a15b823653ca9a) | No |
+| [Neon Agent Skills](https://github.com/neondatabase/agent-skills) | 132 | [2026-12-27](https://github.com/neondatabase/agent-skills/commit/7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb) | No |
+| [ClickHouse Agent Skills](https://github.com/ClickHouse/agent-skills) | 590 | [2026-12-21](https://github.com/ClickHouse/agent-skills/commit/2ffc33593fe04ea9325a8e537b3839f6ebb7ad11) | No |
+| [Hugging Face Skills](https://github.com/huggingface/skills) | 11,591 | [2026-12-17](https://github.com/huggingface/skills/commit/a36995947892afcd42e27f168c9d9962f54ff273) | No |
+| [Apify Agent Skills](https://github.com/apify/agent-skills) | 2,560 | [2026-12-03](https://github.com/apify/agent-skills/commit/64aa987a6c6d1609a09aa6ed717c5ba8687e1392) | No |
+| [Firecrawl Skills](https://github.com/firecrawl/skills) | 220 | [2026-12-28](https://github.com/firecrawl/skills/commit/e233c19b51b3d71117a0fff0dc1a6d2bfc894d26) | No |
+| [Cloudflare Skills](https://github.com/cloudflare/skills) | 3,821 | [2026-12-17](https://github.com/cloudflare/skills/commit/632f781b4a1f889050af7dbf70e83375135ba1ad) | No |
+| [Microsoft Skills](https://github.com/microsoft/skills) | 3,393 | [2026-12-14](https://github.com/microsoft/skills/commit/a50fc3f32c922763fef923d8ce4623fd5badbf73) | No |
+| [HashiCorp Agent Skills](https://github.com/hashicorp/agent-skills) | 965 | [2026-11-04](https://github.com/hashicorp/agent-skills/commit/5e30fa5c867ba6777c37e4206babfd08049c396f) | No |
+| [Sentry Skills](https://github.com/getsentry/skills) | 1,281 | [2026-12-22](https://github.com/getsentry/skills/commit/6bc9c0e69772c3511c424a063e78f396566927dd) | No |
+| [Playwright Skill](https://github.com/lackeyjb/playwright-skill) | 3,389 | [2026-08-14](https://github.com/lackeyjb/playwright-skill/commit/dd47a6a023e249eb1b36e9e943eab89d0900865d) | No |
 | [FFUF Skill](https://github.com/jthack/ffuf_claude_skill) | 221 | [2025-10-16](https://github.com/jthack/ffuf_claude_skill/commit/50fd4af4d8bd60cfc48fd84eda1720fbd718857d) | No |
-| [Vercel Agent Browser](https://github.com/vercel-labs/agent-browser) | 56,999 | [2026-12-26](https://github.com/vercel-labs/agent-browser/commit/e461e8e92fc8b90d1952259f52b0351045ee6594) | No |
-| [ECC (Everything Claude Code)](https://github.com/affaan-m/ECC) | 331,181 | [2026-12-29](https://github.com/affaan-m/ECC/commit/b5aa19e15c8fd370319ea22f8d1104d42aa0af34) | No |
-| [wshobson Agents](https://github.com/wshobson/agents) | 44,228 | [2026-12-25](https://github.com/wshobson/agents/commit/6bd882757248cbe78282d8625b61fec169bf3045) | No |
-| [Planning with Files](https://github.com/OthmanAdi/planning-with-files) | 28,856 | [2026-12-28](https://github.com/OthmanAdi/planning-with-files/commit/649f84280672737ae82a93fbf9228352f22524cf) | No |
+| [Vercel Agent Browser](https://github.com/vercel-labs/agent-browser) | 57,058 | [2026-12-26](https://github.com/vercel-labs/agent-browser/commit/e461e8e92fc8b90d1952259f52b0351045ee6594) | No |
+| [ECC (Everything Claude Code)](https://github.com/affaan-m/ECC) | 331,820 | [2026-12-29](https://github.com/affaan-m/ECC/commit/b5aa19e15c8fd370319ea22f8d1104d42aa0af34) | No |
+| [wshobson Agents](https://github.com/wshobson/agents) | 44,268 | [2026-12-25](https://github.com/wshobson/agents/commit/6bd882757248cbe78282d8625b61fec169bf3045) | No |
+| [Planning with Files](https://github.com/OthmanAdi/planning-with-files) | 28,868 | [2026-12-29](https://github.com/OthmanAdi/planning-with-files/commit/04f1cc362ef46a5d59fa32bb2177af4ebb7daf0a) | No |
 | [Claude-Codex Skills](https://github.com/levnikolaevich/claude-code-skills) | 601 | [2026-12-12](https://github.com/levnikolaevich/claude-code-skills/commit/5f3cf525f393579c6e4b06de8779b2cda2bfa7d0) | No |
-| [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,064 | [2026-12-28](https://github.com/K-Dense-AI/scientific-agent-skills/commit/cf1d86a151032053f89089b79f24642240b754cb) | No |
-| [Remotion Skills](https://github.com/remotion-dev/skills) | 10,523 | [2026-12-28](https://github.com/remotion-dev/skills/commit/f5a5c35113cc558a1cadb5c2c1201adbdba368e3) | No |
-| [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | 38,752 | [2026-12-18](https://github.com/anthropics/knowledge-work-plugins/commit/cda82fc853026cda5cfac488ea6d931cf5c89859) | No |
-| [n8n Skills](https://github.com/czlonkowski/n8n-skills) | 6,866 | [2026-12-08](https://github.com/czlonkowski/n8n-skills/commit/f370a6c7085e52ed9749c53820ff495584ecfbf2) | No |
-| [Claude Skills by alirezarezvani](https://github.com/alirezarezvani/claude-skills) | 31,724 | [2026-12-03](https://github.com/alirezarezvani/claude-skills/commit/40b19f35dbeb989f87fae219f700cbc7af635a61) | No |
+| [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,172 | [2026-12-28](https://github.com/K-Dense-AI/scientific-agent-skills/commit/cf1d86a151032053f89089b79f24642240b754cb) | No |
+| [Remotion Skills](https://github.com/remotion-dev/skills) | 10,594 | [2026-12-28](https://github.com/remotion-dev/skills/commit/f5a5c35113cc558a1cadb5c2c1201adbdba368e3) | No |
+| [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) | 38,789 | [2026-12-18](https://github.com/anthropics/knowledge-work-plugins/commit/cda82fc853026cda5cfac488ea6d931cf5c89859) | No |
+| [n8n Skills](https://github.com/czlonkowski/n8n-skills) | 6,878 | [2026-12-08](https://github.com/czlonkowski/n8n-skills/commit/f370a6c7085e52ed9749c53820ff495584ecfbf2) | No |
+| [Claude Skills by alirezarezvani](https://github.com/alirezarezvani/claude-skills) | 31,763 | [2026-12-03](https://github.com/alirezarezvani/claude-skills/commit/40b19f35dbeb989f87fae219f700cbc7af635a61) | No |
 | [Roost](https://github.com/Beakpoint-Insights/roost) | 37 | [2026-12-09](https://github.com/Beakpoint-Insights/roost/commit/93478be1c7dc2bacb9af395034943171b7c7bf6e) | No |
-| [Academic Writing Skills](https://github.com/WenyuChiou/academic-writing-skills) | 875 | [2026-12-29](https://github.com/WenyuChiou/academic-writing-skills/commit/a80b8e719c12db6b053352d142599d0e0b59720d) | No |
+| [Academic Writing Skills](https://github.com/WenyuChiou/academic-writing-skills) | 881 | [2026-12-29](https://github.com/WenyuChiou/academic-writing-skills/commit/d3f0c66c780d24adb70b1aa1ebb660919fa89645) | No |
 
 <!-- freshness:end -->
 
