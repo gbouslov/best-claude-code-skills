@@ -492,16 +492,15 @@
 <p dir="auto">Some entries above are skills distributed inside plugins. Choose the skills-only route when upstream offers it and that is all your task needs; choose the plugin when you need its other components. Compare actual bundles in <a href="https://github.com/gbouslov/best-claude-code-plugins">Best Claude Code Plugins</a>.</p>
 <h2 dir="auto" id="claude-code-skills-examples-and-best-practices">Claude Code skills examples and best practices</h2>
 <p dir="auto">For a small workflow of your own, create <code class="notranslate">.claude/skills/review-change/SKILL.md</code> in the project:</p>
-<pre lang="markdown" class="notranslate"><code class="notranslate">---
-name: review-change
-description: Review a proposed change against its acceptance criteria before merging.
----
+<div class="highlight highlight-text-md" dir="auto"><pre class="notranslate"><span class="pl-s">---</span>
+<span class="pl-ent">name</span>: <span class="pl-s">review-change</span>
+<span class="pl-ent">description</span>: <span class="pl-s">Review a proposed change against its acceptance criteria before merging.</span>
+<span class="pl-s">---</span>
 
 Read the acceptance criteria and changed files within the current repository.
 Explain which criteria the change satisfies, identify missing checks, and
 suggest the next verification. Report findings without editing files or
-running deployment commands.
-</code></pre>
+running deployment commands.</pre></div>
 <p dir="auto">Invoke it with <code class="notranslate">/review-change</code>. Make the description specific, keep long references in supporting files, and check the workflow on realistic tasks. Compare its results with and without the skill before relying on it; the <a href="https://agentskills.io/skill-creation/evaluating-skills" rel="nofollow">official evaluation guide</a> describes that process. The <a href="https://code.claude.com/docs/en/skills" rel="nofollow">Claude Code skills guide</a> covers frontmatter and invocation controls.</p>
 <h2 dir="auto" id="install-and-list-claude-code-skills">Install and list Claude Code skills</h2>
 <p dir="auto">Follow the linked project's setup instructions. Repositories distribute skills in different ways: some are plugin marketplaces, some support the skills CLI, and some document copying an individual folder.</p>
@@ -564,7 +563,7 @@ running deployment commands.
 <p dir="auto">Source review dates above describe editorial checks of upstream scope and setup. The table below tracks repository metadata; a commit can change any file and does not establish when a particular skill changed.</p>
 
 <h2 dir="auto" id="repository-activity">Repository activity</h2>
-<p dir="auto">Repository metadata checked <strong>2026-12-30 (UTC)</strong>. Stars, latest default-branch commit and archive status describe each source repository, including shared repositories; they do not measure an individual plugin or skill release. Selection and installation guidance are reviewed separately.</p>
+<p dir="auto">Repository metadata checked <strong>2026-12-31 (UTC)</strong>. Stars, latest default-branch commit and archive status describe each source repository, including shared repositories; they do not measure an individual plugin or skill release. Selection and installation guidance are reviewed separately.</p>
 <markdown-accessiblity-table><div class="table-wrap"><table role="table">
 <thead>
 <tr>
@@ -577,49 +576,49 @@ running deployment commands.
 <tbody>
 <tr>
 <td><a href="https://github.com/anthropics/skills">Anthropic Skills</a></td>
-<td align="right">213,566</td>
+<td align="right">213,828</td>
 <td><a href="https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070">2026-12-22</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/vercel-labs/agent-skills">Vercel Agent Skills</a></td>
-<td align="right">36,529</td>
+<td align="right">36,568</td>
 <td><a href="https://github.com/vercel-labs/agent-skills/commit/18e8440f8e9eebe072fe1617bf19af957e942a97">2026-12-11</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/mattpocock/skills">Matt Pocock Skills</a></td>
-<td align="right">361,111</td>
+<td align="right">362,626</td>
 <td><a href="https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581">2026-12-28</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/obra/superpowers">Superpowers</a></td>
-<td align="right">345,658</td>
+<td align="right">346,230</td>
 <td><a href="https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195">2026-12-12</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/expo/skills">Expo Skills</a></td>
-<td align="right">4,488</td>
+<td align="right">4,500</td>
 <td><a href="https://github.com/expo/skills/commit/759923e0f388dbdab41d014a47fbf87a74bf6621">2026-12-17</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/trailofbits/skills">Trail of Bits Skills</a></td>
-<td align="right">9,223</td>
+<td align="right">9,237</td>
 <td><a href="https://github.com/trailofbits/skills/commit/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5">2026-12-10</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/obsidianmd/obsidian-skills">Obsidian Skills</a></td>
-<td align="right">60,256</td>
+<td align="right">60,314</td>
 <td><a href="https://github.com/obsidianmd/obsidian-skills/commit/43d0e1faa2c671b07264cfd5e2406d6f5745eba5">2026-12-14</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/coreyhaines31/marketingskills">Marketing Skills</a></td>
-<td align="right">69,470</td>
+<td align="right">70,070</td>
 <td><a href="https://github.com/coreyhaines31/marketingskills/commit/47035bbd89c1b472dc54c011189d234d68e9c234">2026-12-29</a></td>
 <td>No</td>
 </tr>
@@ -637,19 +636,19 @@ running deployment commands.
 </tr>
 <tr>
 <td><a href="https://github.com/stripe/ai">Stripe AI</a></td>
-<td align="right">2,176</td>
+<td align="right">2,181</td>
 <td><a href="https://github.com/stripe/ai/commit/335fe82ee80360ef58431ed621446dcc5ecad105">2026-12-24</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/resend/resend-skills">Resend Skills</a></td>
 <td align="right">229</td>
-<td><a href="https://github.com/resend/resend-skills/commit/cf55671722e130d74afe5166d222095007eb02c8">2026-12-29</a></td>
+<td><a href="https://github.com/resend/resend-skills/commit/f3a860e377356ddd3de7f82da63409fedf59400b">2026-12-30</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/callstackincubator/agent-skills">Callstack Agent Skills</a></td>
-<td align="right">1,761</td>
+<td align="right">1,763</td>
 <td><a href="https://github.com/callstackincubator/agent-skills/commit/59e9d17446a248b21d86f078fcd0bd2d36db1ca4">2026-10-08</a></td>
 <td>No</td>
 </tr>
@@ -661,38 +660,38 @@ running deployment commands.
 </tr>
 <tr>
 <td><a href="https://github.com/flutter/agent-plugins">Flutter Agent Plugins</a></td>
-<td align="right">3,289</td>
+<td align="right">3,296</td>
 <td><a href="https://github.com/flutter/agent-plugins/commit/4525385100af3536abbe04230bcf2fea265ae56d">2026-12-18</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/dart-lang/skills">Dart Skills</a></td>
-<td align="right">583</td>
+<td align="right">584</td>
 <td><a href="https://github.com/dart-lang/skills/commit/f8b0bb938461e87c0fd0bd440f9777b7febc6c76">2026-12-07</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/conorluddy/ios-simulator-skill">iOS Simulator Skill</a></td>
-<td align="right">1,383</td>
+<td align="right">1,386</td>
 <td><a href="https://github.com/conorluddy/ios-simulator-skill/commit/56b48ba2dd44d06b35b717033dfabc1aa91b1ad3">2026-12-25</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/supabase/agent-skills">Supabase Agent Skills</a></td>
-<td align="right">3,313</td>
+<td align="right">3,319</td>
 <td><a href="https://github.com/supabase/agent-skills/commit/c9be0e931b7930f7d02126d04774d904c381e7d7">2026-10-02</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/prisma/skills">Prisma Skills</a></td>
-<td align="right">89</td>
-<td><a href="https://github.com/prisma/skills/commit/2e495ae6e31ccd7cbca4433ef0a15b823653ca9a">2026-12-23</a></td>
+<td align="right">90</td>
+<td><a href="https://github.com/prisma/skills/commit/f55a9ed43bdd62cb51b6037c61618c8885151404">2026-12-30</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/neondatabase/agent-skills">Neon Agent Skills</a></td>
 <td align="right">132</td>
-<td><a href="https://github.com/neondatabase/agent-skills/commit/7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb">2026-12-27</a></td>
+<td><a href="https://github.com/neondatabase/agent-skills/commit/9c0961b7dfac3754e731f23316cc7dea3d21ff81">2026-12-30</a></td>
 <td>No</td>
 </tr>
 <tr>
@@ -703,49 +702,49 @@ running deployment commands.
 </tr>
 <tr>
 <td><a href="https://github.com/huggingface/skills">Hugging Face Skills</a></td>
-<td align="right">11,591</td>
-<td><a href="https://github.com/huggingface/skills/commit/a36995947892afcd42e27f168c9d9962f54ff273">2026-12-17</a></td>
+<td align="right">11,596</td>
+<td><a href="https://github.com/huggingface/skills/commit/a59341a672191f53d63157755606af3c3c3b2194">2026-12-30</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/apify/agent-skills">Apify Agent Skills</a></td>
-<td align="right">2,560</td>
+<td align="right">2,561</td>
 <td><a href="https://github.com/apify/agent-skills/commit/64aa987a6c6d1609a09aa6ed717c5ba8687e1392">2026-12-03</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/firecrawl/skills">Firecrawl Skills</a></td>
-<td align="right">220</td>
+<td align="right">222</td>
 <td><a href="https://github.com/firecrawl/skills/commit/e233c19b51b3d71117a0fff0dc1a6d2bfc894d26">2026-12-28</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/cloudflare/skills">Cloudflare Skills</a></td>
-<td align="right">3,821</td>
+<td align="right">3,826</td>
 <td><a href="https://github.com/cloudflare/skills/commit/632f781b4a1f889050af7dbf70e83375135ba1ad">2026-12-17</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/microsoft/skills">Microsoft Skills</a></td>
-<td align="right">3,393</td>
+<td align="right">3,398</td>
 <td><a href="https://github.com/microsoft/skills/commit/a50fc3f32c922763fef923d8ce4623fd5badbf73">2026-12-14</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/hashicorp/agent-skills">HashiCorp Agent Skills</a></td>
-<td align="right">965</td>
+<td align="right">966</td>
 <td><a href="https://github.com/hashicorp/agent-skills/commit/5e30fa5c867ba6777c37e4206babfd08049c396f">2026-11-04</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/getsentry/skills">Sentry Skills</a></td>
-<td align="right">1,281</td>
+<td align="right">1,283</td>
 <td><a href="https://github.com/getsentry/skills/commit/6bc9c0e69772c3511c424a063e78f396566927dd">2026-12-22</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/lackeyjb/playwright-skill">Playwright Skill</a></td>
-<td align="right">3,389</td>
+<td align="right">3,390</td>
 <td><a href="https://github.com/lackeyjb/playwright-skill/commit/dd47a6a023e249eb1b36e9e943eab89d0900865d">2026-08-14</a></td>
 <td>No</td>
 </tr>
@@ -757,25 +756,25 @@ running deployment commands.
 </tr>
 <tr>
 <td><a href="https://github.com/vercel-labs/agent-browser">Vercel Agent Browser</a></td>
-<td align="right">57,058</td>
-<td><a href="https://github.com/vercel-labs/agent-browser/commit/e461e8e92fc8b90d1952259f52b0351045ee6594">2026-12-26</a></td>
+<td align="right">57,113</td>
+<td><a href="https://github.com/vercel-labs/agent-browser/commit/e8d8cd2531f4b945c2d442b23cdadad7f80d3b80">2026-12-30</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/affaan-m/ECC">ECC (Everything Claude Code)</a></td>
-<td align="right">331,820</td>
-<td><a href="https://github.com/affaan-m/ECC/commit/b5aa19e15c8fd370319ea22f8d1104d42aa0af34">2026-12-29</a></td>
+<td align="right">332,324</td>
+<td><a href="https://github.com/affaan-m/ECC/commit/e6e43109fa6c1226ccdfa479bb968d3fa311b21e">2026-12-30</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/wshobson/agents">wshobson Agents</a></td>
-<td align="right">44,268</td>
+<td align="right">44,291</td>
 <td><a href="https://github.com/wshobson/agents/commit/6bd882757248cbe78282d8625b61fec169bf3045">2026-12-25</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/OthmanAdi/planning-with-files">Planning with Files</a></td>
-<td align="right">28,868</td>
+<td align="right">28,892</td>
 <td><a href="https://github.com/OthmanAdi/planning-with-files/commit/04f1cc362ef46a5d59fa32bb2177af4ebb7daf0a">2026-12-29</a></td>
 <td>No</td>
 </tr>
@@ -787,31 +786,31 @@ running deployment commands.
 </tr>
 <tr>
 <td><a href="https://github.com/K-Dense-AI/scientific-agent-skills">Scientific Agent Skills</a></td>
-<td align="right">62,172</td>
+<td align="right">62,253</td>
 <td><a href="https://github.com/K-Dense-AI/scientific-agent-skills/commit/cf1d86a151032053f89089b79f24642240b754cb">2026-12-28</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/remotion-dev/skills">Remotion Skills</a></td>
-<td align="right">10,594</td>
-<td><a href="https://github.com/remotion-dev/skills/commit/f5a5c35113cc558a1cadb5c2c1201adbdba368e3">2026-12-28</a></td>
+<td align="right">10,669</td>
+<td><a href="https://github.com/remotion-dev/skills/commit/82b4a2d87e24bab5384976b91a8aa2ed3da4162a">2026-12-30</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/anthropics/knowledge-work-plugins">Anthropic Knowledge Work Plugins</a></td>
-<td align="right">38,789</td>
+<td align="right">38,809</td>
 <td><a href="https://github.com/anthropics/knowledge-work-plugins/commit/cda82fc853026cda5cfac488ea6d931cf5c89859">2026-12-18</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/czlonkowski/n8n-skills">n8n Skills</a></td>
-<td align="right">6,878</td>
+<td align="right">6,882</td>
 <td><a href="https://github.com/czlonkowski/n8n-skills/commit/f370a6c7085e52ed9749c53820ff495584ecfbf2">2026-12-08</a></td>
 <td>No</td>
 </tr>
 <tr>
 <td><a href="https://github.com/alirezarezvani/claude-skills">Claude Skills by alirezarezvani</a></td>
-<td align="right">31,763</td>
+<td align="right">31,803</td>
 <td><a href="https://github.com/alirezarezvani/claude-skills/commit/40b19f35dbeb989f87fae219f700cbc7af635a61">2026-12-03</a></td>
 <td>No</td>
 </tr>
@@ -823,7 +822,7 @@ running deployment commands.
 </tr>
 <tr>
 <td><a href="https://github.com/WenyuChiou/academic-writing-skills">Academic Writing Skills</a></td>
-<td align="right">881</td>
+<td align="right">889</td>
 <td><a href="https://github.com/WenyuChiou/academic-writing-skills/commit/d3f0c66c780d24adb70b1aa1ebb660919fa89645">2026-12-29</a></td>
 <td>No</td>
 </tr>
